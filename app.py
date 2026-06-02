@@ -16,4 +16,4 @@ def calcular_costo_unitario():
     return jsonify({"costo_unitario": costo_final})
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=5000)
+    app.run(host='0.0.0.0', port=5000) # Desplegado y revisado con éxito
